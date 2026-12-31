@@ -28,11 +28,14 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'dleomil/dleomil'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    environment: profile-cards
     concurrency: profile-cards
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
       - name: Render both cards
         env:
           GH_TOKEN: ${{ github.token }}
@@ -51,7 +54,7 @@ jobs:
           printf '%s\n' "${SIGNING_KEY:?Missing signing key}" > "$key"
           unset SIGNING_KEY
           git config user.name profile-cards
-          git config user.email profile-cards@users.noreply.github.com
+          git config user.email profile-cards@automation.invalid
           git config gpg.format ssh
           git config user.signingkey "$key"
           git config gpg.ssh.allowedSignersFile "$PWD/.github/allowed_signers"

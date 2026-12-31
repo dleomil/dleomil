@@ -13,7 +13,12 @@ def page(number=1, more=False, names=("A&B", "CSS")):
              for i, name in enumerate(names)]
     repo = {"id": number, "languages": {"totalCount": len(edges), "edges": edges}}
     return {"data": {"user": {
-        "contributionsCollection": dict(zip(cards.FIELDS, [101, 102, 103, 7])),
+        "contributionsCollection": {
+            "totalCommitContributions": 101,
+            "totalPullRequestContributions": 102,
+            "totalIssueContributions": 103,
+            "totalRepositoriesWithContributedCommits": 7,
+        },
         "repositories": {"nodes": [repo], "totalCount": number + int(more),
                          "pageInfo": {"hasNextPage": more}}
     }}}
@@ -34,9 +39,10 @@ class CardTests(unittest.TestCase):
         cards.update([page()], self.folder)
         self.assertEqual(self.snapshot(), before)
         self.assertEqual(set(before), {"stats.svg", "languages.svg"})
-        labels = list(ElementTree.fromstring(before["stats.svg"]).itertext())
-        for n in ["101", "102", "103", "7"]:
-            self.assertIn(n, labels)
+        svg = ElementTree.fromstring(before["stats.svg"])
+        labels = [node.text for node in svg.findall("{*}text")]
+        self.assertEqual(labels[2:], ["Commits", "101", "Pull requests", "102",
+                                      "Issues", "103", "7", "repos"])
 
     def test_pages_and_escaping(self):
         cards.update([page(more=True), page(2, names=("A&B",))], self.folder)
@@ -48,7 +54,7 @@ class CardTests(unittest.TestCase):
         cards.update([page(names="ABCDE")], self.folder)
         svg = self.snapshot()["languages.svg"]
         self.assertIn(b"Other", svg)
-        self.assertIn(b"20.00%", svg)
+        self.assertEqual(svg.count(b"20.00%"), 2)
 
     def test_preserve_pair_on_error(self):
         before = self.snapshot()
