@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="192" viewBox="0 0 390 192" font-family="Arial, sans-serif">
+<rect x=".5" y=".5" width="389" height="191" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="21" y="33" font-size="19" fill="#58a6ff" font-weight="700" text-anchor="start">Most Used Languages</text>
+<text x="21" y="55" font-size="13" fill="#a5b3c3" font-weight="500" text-anchor="start">Public repositories · By code size</text>
+<clipPath id="bar"><rect x="21" y="79" width="348" height="12" rx="6"/></clipPath>
+<rect clip-path="url(#bar)" x="21.0000" y="79" width="334.1609" height="12" fill="#f1e05a"/>
+<circle cx="28" cy="119" r="6" fill="#f1e05a"/>
+<text x="42" y="124" font-size="14" fill="#e6edf3" font-weight="500" text-anchor="start">JavaScript</text>
+<text x="182" y="124" font-size="14" fill="#c9d1d9" font-weight="600" text-anchor="end">96.02%</text>
+<rect clip-path="url(#bar)" x="355.1609" y="79" width="5.3793" height="12" fill="#e34c26"/>
+<circle cx="214" cy="119" r="6" fill="#e34c26"/>
+<text x="228" y="124" font-size="14" fill="#e6edf3" font-weight="500" text-anchor="start">HTML</text>
+<text x="368" y="124" font-size="14" fill="#c9d1d9" font-weight="600" text-anchor="end">1.55%</text>
+<rect clip-path="url(#bar)" x="360.5402" y="79" width="5.3229" height="12" fill="#b07219"/>
+<circle cx="28" cy="153" r="6" fill="#b07219"/>
+<text x="42" y="158" font-size="14" fill="#e6edf3" font-weight="500" text-anchor="start">Java</text>
+<text x="182" y="158" font-size="14" fill="#c9d1d9" font-weight="600" text-anchor="end">1.53%</text>
+<rect clip-path="url(#bar)" x="365.8631" y="79" width="3.1369" height="12" fill="#663399"/>
+<circle cx="214" cy="153" r="6" fill="#663399"/>
+<text x="228" y="158" font-size="14" fill="#e6edf3" font-weight="500" text-anchor="start">CSS</text>
+<text x="368" y="158" font-size="14" fill="#c9d1d9" font-weight="600" text-anchor="end">0.90%</text>
+</svg>
