@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="192" viewBox="0 0 390 192" font-family="Arial, sans-serif">
+<rect x=".5" y=".5" width="389" height="191" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="21" y="33" font-size="19" fill="#58a6ff" font-weight="700" text-anchor="start">GitHub Stats</text>
+<text x="21" y="55" font-size="13" fill="#a5b3c3" font-weight="500" text-anchor="start">Contributions · Last 12 months</text>
+<path transform="translate(20 77)" stroke="#58a6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M1 9H5M13 9H17M13 9a4 4 0 1 1-8 0a4 4 0 1 1 8 0"/>
+<text x="49" y="91" font-size="15" fill="#e6edf3" font-weight="500" text-anchor="start">Commits</text>
+<text x="204" y="91" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="end">437</text>
+<path transform="translate(20 111)" stroke="#58a6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M4 6v10M6 4a2 2 0 1 1-4 0a2 2 0 1 1 4 0M16 14a2 2 0 1 1-4 0a2 2 0 1 1 4 0M14 12V6Q14 4 12 4H9M11 2L9 4L11 6"/>
+<text x="49" y="125" font-size="15" fill="#e6edf3" font-weight="500" text-anchor="start">Pull requests</text>
+<text x="204" y="125" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="end">391</text>
+<path transform="translate(20 145)" stroke="#58a6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M16 9a7 7 0 1 1-14 0a7 7 0 1 1 14 0M9 9h.1"/>
+<text x="49" y="159" font-size="15" fill="#e6edf3" font-weight="500" text-anchor="start">Issues</text>
+<text x="204" y="159" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="end">330</text>
+<circle cx="301" cy="119" r="47" stroke="#254970" stroke-width="5" fill="none"/>
+<circle cx="301" cy="119" r="47" stroke="#58a6ff" stroke-width="5" fill="none" stroke-dasharray="5 5"/>
+<text x="301" y="121" font-size="32" fill="#f0f6fc" font-weight="700" text-anchor="middle">7</text>
+<text x="301" y="141" font-size="13" fill="#b1bfd1" font-weight="500" text-anchor="middle">repos</text>
+</svg>

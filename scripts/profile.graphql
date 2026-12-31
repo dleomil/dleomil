@@ -1,0 +1,22 @@
+query($endCursor: String) {
+  user(login: "dleomil") {
+    contributionsCollection {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalIssueContributions
+      totalRepositoriesWithContributedCommits
+    }
+    repositories(first: 50, after: $endCursor, privacy: PUBLIC,
+                 isFork: false, ownerAffiliations: OWNER, orderBy: {field: NAME, direction: ASC}) {
+      pageInfo { hasNextPage endCursor }
+      totalCount
+      nodes {
+        id
+        languages(first: 100) {
+          totalCount
+          edges { size node { name color } }
+        }
+      }
+    }
+  }
+}

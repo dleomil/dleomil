@@ -1,14 +1,8 @@
-### E ai todo mundo!   🇧🇷 ⚙️ 🏁 🔧
+### Olá, sou Daniel Leomil! 🇧🇷 ⚙️ 🏁 🔧
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dleomil&show_icons=true&theme=dark&include_all_commits=true&count_private=true)](https://github.com/dleomil)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dleomil&layout=compact&langs_count=7&theme=dark)](https://github.com/dleomil)
+**Executivo de tecnologia · Liderança em engenharia, arquitetura e IA**<br>
+Technology Executive · Engineering Leadership, Architecture &amp; AI
 
-##
-  
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCQQqCRWKkGjOc0d97QsRkxA)
-[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dleomil)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/dleomil)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/dleomil)
-[![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dleomil@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielleomil)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dleomil)
+<img src="assets/stats.svg" alt="GitHub Stats · Last 12 months" width="390"> <img src="assets/languages.svg" alt="Most Used Languages · Public repositories" width="390">
+
+<a href="https://www.linkedin.com/in/danielleomil"><img src="assets/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.youtube.com/channel/UCQQqCRWKkGjOc0d97QsRkxA"><img src="assets/youtube.svg" alt="YouTube" height="28"></a> <a href="https://medium.com/@dleomil"><img src="assets/medium.svg" alt="Medium" height="28"></a> <a href="mailto:dleomil@gmail.com"><img src="assets/gmail.svg" alt="Gmail" height="28"></a> <a href="https://instagram.com/dleomil"><img src="assets/instagram.svg" alt="Instagram" height="28"></a> <a href="https://twitter.com/dleomil"><img src="assets/x.svg" alt="X" height="28"></a> <a href="https://www.facebook.com/dleomil"><img src="assets/facebook.svg" alt="Facebook" height="28"></a>
